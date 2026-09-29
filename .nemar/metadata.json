@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Motor Imagery dataset from Cho et al 2017",
-  "description": "A motor imagery brain-computer interface dataset comprising EEG recordings from 52 healthy subjects performing kinesthetic imagery of left and right hand finger movements. The dataset includes 100-120 trials per class with concurrent EMG recordings, psychological and physiological questionnaires, 3D electrode coordinates, and non-task-related control states. Mean classification accuracy of 67.46% (±13.17%) demonstrates substantial inter-subject variability in motor imagery discriminability.",
-  "methods_description": "EEG data were acquired at 512 Hz using a Biosemi ActiveTwo system with 64 active electrodes in standard 10-05 montage plus 4 EMG channels. Subjects performed kinesthetic motor imagery of left and right hand finger movements during 3-second cued trials across 5-6 runs. Additional data included non-task-related states (eye blinking, eyeball movements, head movement, jaw clenching, resting state) and real hand movement trials. 3D electrode coordinates were measured using Polhemus Fastrak digitizer. Experiments were conducted in four time slots with controlled background noise levels (37-39 dB).",
+  "description": "A motor imagery brain-computer interface EEG dataset from 52 healthy subjects performing left- and right-hand kinesthetic finger movement imagery. Recordings include 64-channel EEG and 4 EMG channels sampled at 512 Hz. They are accompanied by psychological and physiological questionnaires, 3D electrode locations, and non-task-related states. This BIDS derivative was generated with MOABB from the original GigaDB deposit.",
+  "methods_description": "EEG was recorded with a Biosemi ActiveTwo system (64 EEG and 4 EMG channels, 512 Hz) using BCI2000. Each trial had a 2 s fixation cross, a 3 s instruction for left- or right-hand motor imagery, and a random 4.1-4.8 s break. Five or six runs were performed per subject, with 100 or 120 trials per class. Additional recordings covered non-task-related states (eye blinks, eye movements, head movement, jaw clenching, rest) and real hand movement. 3D electrode coordinates were measured with a Polhemus Fastrak digitizer.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,19 +15,23 @@
   },
   "keywords": [
     {
-      "term": "motor imagery"
-    },
-    {
       "term": "EEG"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
-      "term": "motor control"
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "event-related desynchronization"
+      "term": "motor imagery"
+    },
+    {
+      "term": "performance variation"
     },
     {
       "term": "subject-to-subject transfer"
@@ -42,7 +46,7 @@
     {
       "identifier": "10.1093/gigascience/gix034",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000245",
@@ -70,13 +74,12 @@
       "funder_name": "GIST Research Institute (GRI) grant funded by the GIST in 2017"
     },
     {
-      "funder_name": "GIST Research Institute",
-      "award_title": "GIST Research Institute (GRI) grant"
+      "funder_name": "GIST Research Institute (GRI)",
+      "award_title": "GRI grant funded by the GIST in 2017"
     },
     {
-      "funder_name": "Institute for Information & Communication Technology Promotion",
-      "award_number": "2017-0-00451",
-      "award_title": "IITP grant funded by the Korea government"
+      "funder_name": "Institute for Information & Communication Technology Promotion (IITP)",
+      "award_number": "2017-0-00451"
     }
   ],
   "resource_type_general": "Dataset",
@@ -85,7 +88,7 @@
     "eeg"
   ],
   "sizes": [
-    "17.9 GB (105 files)"
+    "16.71 GB (105 files)"
   ],
   "formats": [
     ".bdf",
