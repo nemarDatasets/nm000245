@@ -5,7 +5,7 @@
  "retrieved": "2026-08-11",
  "retrieved_by": "moabb.datasets.Cho2017.data_path()",
  "upstream_cache_root": "/expanse/lustre/scratch/bpinto/temp_project/sourcedata_staging/mne_data/MNE-gigadb-data/gigadb-datasets/live/pub/10.5524/100001_101000/100295/mat_data",
- "license": "CC-BY-4.0",
+ "license": "CC0-1.0",
  "doi": "10.5524/100295",
  "naming": "upstream_filenames_restored",
  "n_files": 52,
