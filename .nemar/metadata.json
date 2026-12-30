@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Motor Imagery dataset from Cho et al 2017",
-  "description": "A motor imagery brain-computer interface EEG dataset from 52 healthy subjects performing left- and right-hand kinesthetic finger movement imagery. Recordings include 64-channel EEG and 4 EMG channels sampled at 512 Hz. They are accompanied by psychological and physiological questionnaires, 3D electrode locations, and non-task-related states. This BIDS derivative was generated with MOABB from the original GigaDB deposit.",
-  "methods_description": "EEG was recorded with a Biosemi ActiveTwo system (64 EEG and 4 EMG channels, 512 Hz) using BCI2000. Each trial had a 2 s fixation cross, a 3 s instruction for left- or right-hand motor imagery, and a random 4.1-4.8 s break. Five or six runs were performed per subject, with 100 or 120 trials per class. Additional recordings covered non-task-related states (eye blinks, eye movements, head movement, jaw clenching, rest) and real hand movement. 3D electrode coordinates were measured with a Polhemus Fastrak digitizer.",
-  "license": "CC-BY-4.0",
+  "description": "EEG dataset for motor imagery brain-computer interface (BCI) research from 52 healthy subjects performing left- and right-hand kinesthetic motor imagery. It includes 64-channel EEG, 4-channel EMG, 3D electrode locations, questionnaire data, and non-task-related states. The data were validated with bad-trial percentage, ERD/ERS, and classification analyses, which showed discriminative information in 38 subjects.",
+  "methods_description": "EEG was recorded at 512 Hz with a Biosemi ActiveTwo system (64 EEG and 4 EMG channels) using BCI2000. Each trial had a 2 s fixation cross, a 3 s left/right-hand motor imagery instruction, and a random 4.1-4.8 s break. Subjects completed five or six runs with feedback after each run. Additional non-task-related recordings (eye blinks, eye movements, head movement, jaw clenching, rest) and real hand movement trials were collected. 3D electrode positions were measured with a Polhemus Fastrak digitizer.",
+  "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
     "Hohyun Cho": {},
@@ -15,11 +15,18 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "motor imagery"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
@@ -28,10 +35,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "motor imagery"
-    },
-    {
-      "term": "performance variation"
+      "term": "event-related desynchronization"
     },
     {
       "term": "subject-to-subject transfer"
@@ -99,5 +103,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "01b6f3c9f0c92891223671bb351de28b216b6c929656e9e03674d6c4334dc124"
+  "source_hash": "45b3759a9073993a429887d49211a169920bea94d2b36e1a655953e34e6d7d88"
 }
