@@ -128,7 +128,7 @@ Schema: HED 8.4.0 | Browse: https://www.hedtags.org/hed-schema-browser
 - **Description**: EEG datasets for motor imagery brain-computer interface from 52 subjects with psychological and physiological questionnaire, EMG datasets, 3D EEG electrode locations, and non-task-related states
 - **DOI**: 10.5524/100295
 - **Associated paper DOI**: 10.1093/gigascience/gix034
-- **License**: CC-BY-4.0
+- **License**: CC0-1.0
 - **Investigators**: Hohyun Cho, Minkyu Ahn, Sangtae Ahn, Moonyoung Kwon, Sung Chan Jun
 - **Senior author**: Sung Chan Jun
 - **Contact**: scjun@gist.ac.kr; TEL: +82-62-715-2216; FAX: +82-62-715-2204

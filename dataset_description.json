@@ -3,7 +3,7 @@
   "BIDSVersion": "1.9.0",
   "HEDVersion": "8.4.0",
   "DatasetType": "derivative",
-  "License": "CC-BY-4.0",
+  "License": "CC0-1.0",
   "Authors": [
     "Hohyun Cho",
     "Minkyu Ahn",
@@ -45,5 +45,5 @@
   ],
   "PublicationYear": 2017,
   "DatasetDOI": "10.82901/nemar.nm000245",
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }

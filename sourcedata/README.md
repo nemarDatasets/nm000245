@@ -10,7 +10,7 @@ URL remaining reachable.
 | Retrieved | 2026-08-11 |
 | Files | 52 |
 | Total size | 10704.0 MB |
-| License | CC-BY-4.0 |
+| License | CC0-1.0 |
 | Upstream DOI | 10.5524/100295 |
 
 File **contents** are byte-for-byte as retrieved; no conversion was applied. Filenames are the upstream names: MOABB's local cache stores each download as `<name>/<md5>-<name>`, and that cache-only hash prefix and wrapper directory were removed.
